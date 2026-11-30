@@ -17,8 +17,8 @@ The project runs from December 2026 to November 2029. Hardware files, code, mode
 
 - [SMHI](https://www.smhi.se/), Swedish Meteorological and Hydrological Institute (coordinator)
 - [University of Gothenburg](https://www.gu.se/en), Department of Marine Sciences
-- PKI Utveckling AB
-- Scanfjord Mollösund AB (operational testbed)
+- [PKI Utveckling AB](https://pkiw.github.io/)
+- [Scanfjord Mollösund AB](https://www.scanfjord.se/) (operational testbed)
 
 ## Related tools
 
