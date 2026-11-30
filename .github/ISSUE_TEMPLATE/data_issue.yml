@@ -1,0 +1,23 @@
+name: Data or annotation issue
+description: A wrong label, a misidentified organism, a broken image or a gap in a dataset.
+labels: [data]
+body:
+  - type: input
+    id: dataset
+    attributes:
+      label: Dataset or file
+      description: Name, version or DOI of the dataset, and the image or sample ID if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: For a misidentification, give the current label and the label you suggest, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting information
+      description: References, screenshots or other images.
