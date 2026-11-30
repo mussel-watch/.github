@@ -7,21 +7,11 @@
 
 **Automated larvae and HAB (harmful algal bloom) monitoring to improve yield reliability and food safety in Swedish mussel farming**
 
-Swedish blue mussel farmers face two problems. The first is timing: spat collector ropes are put out by calendar and experience, but only larvae at the *pediveliger* stage can settle. The second is warning: weekly toxin monitoring often finds harmful algae (*Dinophysis*, *Alexandrium*, *Pseudo-nitzschia*) too late to save the harvest window.
+Swedish blue mussel farmers face two problems. The first is timing: spat collector ropes are put out by calendar and experience, but only larvae at the *pediveliger* stage can settle. The second is warning: weekly toxin monitoring often finds harmful algae (e.g. *Dinophysis*, *Alexandrium*, *Pseudo-nitzschia*) too late to save the harvest window.
 
-This project puts open, 3D-printed microscopes ([PlanktoScope](https://github.com/fairscope/PlanktoScope), [OpenFlexure](https://openflexure.org/)) at a working mussel farm. AI classifiers count larvae and harmful algae in the images, and the results feed **PEARL** (*Phytoplankton Early-warning And Recruitment-of-Larvae*), a web service with two signals for farmers: *deploy ropes now* and *harvest soon / closure risk*.
+This project puts open, 3D-printed microscopes ([PlanktoScope](https://github.com/fairscope/PlanktoScope), [OpenFlexure](https://openflexure.org/)) at a working mussel farm. AI classifiers count larvae and harmful algae in the images, and the results feed a web service with two signals for farmers: *deploy ropes now* and *harvest soon / closure risk*.
 
 The project runs from December 2026 to November 2029. Hardware files, code, model weights and annotated images are released openly.
-
-## Work packages
-
-| WP | Topic | Lead |
-|---|---|---|
-| 1 | Hardware development and field deployment | PKI Utveckling AB |
-| 2 | Image data and AI models | SMHI |
-| 3 | Data-driven spat deployment under fouling pressure | University of Gothenburg |
-| 4 | Harmful algal bloom early warning | SMHI |
-| 5 | PEARL platform and open release | SMHI |
 
 ## Partners
 
@@ -41,5 +31,3 @@ Data are delivered to the Swedish national archive [SHARK](https://shark.smhi.se
 ## Funding
 
 This work was funded by Formas – a Swedish Research Council for Sustainable Development (grant 2026-01214).
-
-<sub>På svenska: *Automatiserad övervakning av larver och skadliga alger för förbättrad produktionspålitlighet och livsmedelssäkerhet i svensk musselodling.* Finansierat av Formas – Ett forskningsråd för hållbar utveckling.</sub>
